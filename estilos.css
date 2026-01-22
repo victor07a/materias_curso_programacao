@@ -1,0 +1,35 @@
+body {
+    background-color: rgb(32, 32, 32);
+}
+h1 {
+    font-size: 45px;
+    color: rgb(14, 14, 14);
+    /*
+        R - red 0 ~ 255
+        G - green
+        B - blue
+    */
+    background-color: rgba(110, 98, 89, 0.137);
+    border: 2px solid rgb(44, 40, 46);
+    text-align: center;
+}
+
+img {
+    width: 160px;
+    height: 160px;
+    border-radius: 20px;
+}
+
+.texto_info {
+    font-size: 25px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+
+ul {
+    list-style: none;
+}
+
+
+a {
+    text-decoration:underlin
+}
